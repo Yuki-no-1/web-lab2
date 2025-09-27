@@ -1,0 +1,72 @@
+﻿@font-face {
+    font-family: 'CustomFont'; 
+    src: url('cac_champagne.woff') format('woff'); 
+   
+  }
+html {
+    background-color: white; 
+}
+.fontlarge {
+            font-size: 50px; }
+.fontmid {
+            font-size: 30px; }
+.fontpink {
+   color:pink;
+   font-size:20px;
+  margin:20px;
+}
+.yellow-pink {
+display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.yellow { 
+	background-color: #e3c875;
+	padding: 1rem;
+}
+.pink { 
+	background-color: #f5a9a9;
+	padding: 1rem;
+}
+.backgrey {
+	background-color: grey;
+}
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   }
+
+.banner {
+   width: 100%;
+   
+}
+.banner img {
+   width: 100%;
+   height: auto; 
+   display: block; 
+}
+.navigation {
+   background-color: #7b68ee; 
+}
+
+.navigation ul {
+   list-style: none;
+   display: flex; 
+   justify-content: space-around; 
+}
+
+.navigation li {
+   padding: 10px 0;
+}
+.navigation a {
+   text-decoration: none;
+   color: #fff; 
+   font-size: 14px; 
+}
+.navigation a:hover {
+   text-decoration: underline;
+}
+
